@@ -1,4 +1,4 @@
-pub trait Summ ary {
+pub trait Summmary {
     fn get_author(&self) -> String;
     fn summarize(&self) -> String {
         format!("tbd by {}", self.get_author())
